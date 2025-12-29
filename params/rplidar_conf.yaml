@@ -1,4 +1,4 @@
-falkor:
+falkor_sensors:
   lidar:
     ros__parameters:
       channel_type: serial

@@ -1,4 +1,4 @@
-falkor:
+falkor_sensors:
   lidar:
     ros__parameters:
       channel_type: serial
@@ -8,3 +8,4 @@ falkor:
       inverted: false
       angle_compensate: true
       scan_mode: Sensitivity
+      #scan_mode: Express
