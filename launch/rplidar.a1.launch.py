@@ -19,7 +19,7 @@ def generate_launch_description():
         package="rplidar_ros",
         executable="rplidar_node",
         name="lidar",
-        namespace="falkor",
+        namespace="falkor_sensors",
         parameters=[falkor_rplidar_cfgs],
         #arguments=['--ros-args', '--log-level', "DEBUG"],
         output={
